@@ -14,12 +14,10 @@ option,choice-74f5bc34-61d2-5a2f-2af2-3bb7aaa26dab,"I heard, you were selling a 
 option,choice-7810eb25-60d1-8023-a243-0339a1f15313,See you!,回见！
 action,action-bc0fecc3-6e33-4056-2a6f-15dfd57cd7c3,We are a caravan of the Icefall Village as I've mentioned.,正如我说过的，我们是冰瀑村的商队。
 action,action-55579a8d-ad06-6bfe-ea93-b97ad3410d5d,"It lies way to the east, behind the Ice Passage.",村子远在东边，在寒冰通道的另一头。
-action,action-e144389d-faa8-5779-7193-7c2742b7b997,"As it is frozen at the moment, it seems like we are stranded here for now.",通道目前封冻着，看来我们暂时被困在这里了。
-action,action-2e8be60a-749e-4d73-6120-9f5ac6fe3d88,"The elders of the village talk about another passage, but this knowledge seems to not be of any use at the moment.",村里的长者提起过另一条通道，但这条消息眼下似乎派不上用场。
-action,action-f6b215f3-724f-60c4-72c8-8357c5529415,"Currently, we are waiting for the passage to thaw, so we may return home.",现在我们只能等通道解冻，好返回家乡。
-action,action-760db694-aeda-79a3-92e4-5b27e5718fe3,"It is my duty to return everyone belonging to this caravan back safely.
-They have chosen to put their faith into me, after all.","把商队的每一个人平安带回去是我的职责。
-毕竟，他们选择了信任我。"
+action,action-e144389d-faa8-5779-7193-7c2742b7b997,"However, the Icefall Passage is completely frozen.
+Since there is no other way through, it looks like we're stuck here for good.","然而，冰瀑通道已经完全封冻。
+既然没有别的路可走，看来我们是要永远困在这里了。"
+action,action-760db694-aeda-79a3-92e4-5b27e5718fe3,As the leader of the caravan it is my duty to take care of the people.,身为商队的领队，照顾好大家是我的职责。
 action,action-69b3c483-5805-ff48-fc33-78a3352b139b,The Icefall residents send out caravans in order to trade wares with the capital.,冰瀑村的居民派出商队，与王都互通贸易。
 action,action-bf11c856-7d10-d9ba-ecca-1ab773a19a14,"East of the Ice Passage, there's plenty of resources the capital is in need of.",寒冰通道以东有许多王都急需的资源。
 action,action-a46b63d9-19f0-7884-6de7-398d826bf1f6,"Some of the other people tend to join us during our travels, as they want to see other parts of the world.",也有些人会在旅途中加入我们，想看看外面的世界。
@@ -33,8 +31,8 @@ There's one I could spare.","不管怎么说，你没听错。
 我确实有一张可以出手。"
 action,action-a597be9d-0ab0-9a9f-682a-3f3a69061c34,"For saving Lennard, I think you deserve it as recompense. It is the very least I could do.",你救了伦纳德，我想这就当作报答，你受之无愧。这是我起码能做的。
 action,action-f1382cda-857a-5902-463d-85692fa782d2,"However, a permit is rather expensive, you know?",不过，通行证可是相当昂贵的，你知道吗？
-action,action-8891e49b-b3c1-f58a-a16f-b72fdcbb9187,You can have this one for around... 4000 gold.,这张就……4000金币让给你吧。
-option,choice-90626732-d3af-e66c-cb64-bd8150733962,Alright. (give 4000 gold),好。（付4000金币）
+action,action-8891e49b-b3c1-f58a-a16f-b72fdcbb9187,You can have this one for around... 800 gold.,这张就……800金币让给你吧。
+option,choice-90626732-d3af-e66c-cb64-bd8150733962,Alright. (give 800 gold),好。（付800金币）
 option,choice-6a5bf924-7f3d-bf26-66b3-34c2f00a5c8c,That's way too much.,这也太贵了。
 action,action-02e50d6d-64a3-f05b-6a72-60e17eeb6786,Permits do not sell quickly. You may return if you change your mind.,通行证一时半会儿也卖不出去。你要是改了主意，随时可以回来。
 action,action-c68b032a-d381-aee4-d596-f01c3745d272,"There you go. If the guards ask, you did not get this from me, alright?",给你。要是卫兵问起，这可不是从我这儿拿的，明白吗？

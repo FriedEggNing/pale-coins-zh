@@ -1,0 +1,11 @@
+type,id,text,zh
+action,action-0e1d9c8c-ff7c-a19a-b32b-097383e45f5a,"Oh hello!
+Are you trying to get to the Icefall Village?","哦，你好！
+你是想去冰瀑村吗？"
+action,action-ddafdfb0-f4c8-c4b6-1471-0ecdb7f37285,Oh hello!,哦，你好！
+option,choice-10f15c70-3bc3-c726-d844-cc3b527395f9,Yes.,是的。
+option,choice-6093f273-48c9-c35d-3d70-f0fc1e71b3d1,No.,不是。
+action,action-d9bd5974-58da-01ff-4634-a8813d588837,"You'd be disappointed, then. Solid ice blocks the way to the other side.",那你要失望了。坚冰封住了通往对面的路。
+action,action-bfbbfdf5-3fe1-795d-a93a-ab63e364225c,"The mages of the academy already tried to break the ice, but nothing worked. They assume it's unnatural, so they have stopped trying.",学院的法师们试过破冰，但什么办法都不管用。他们认为这冰并非天然形成，于是放弃了。
+action,action-86c93ef9-fc5c-6900-90b8-b3533aa945dc,You wouldn't be able to get through the passage anyway due to the solid ice.,反正通道被坚冰封死了，你也过不去。
+action,action-6f93d5b2-6ac9-60b1-ff84-a3f2e5540b45,"Some still believe the ice will melt someday, but if you ask me, I don't think we'll ever return home.",有些人还相信冰总有一天会化，但要我说，我们恐怕再也回不了家了。

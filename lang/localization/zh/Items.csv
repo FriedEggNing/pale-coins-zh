@@ -1,4 +1,4 @@
-,en,de,zh
+key,en,de,zh
 ,,,
 ,,,
 ,,,
@@ -115,6 +115,8 @@ boots_swamp_boots_desc,"Simple footwear of the Rhoga people, back when their for
 armor_shadow_crow_name,Shadow Crow Mantle,Schattenkrähenmantel,影鸦斗篷
 helmet_shadow_crow_name,Shadow Crow Beak,Schattenkrähenschnabel,影鸦之喙
 gloves_flamebite_gloves_name,Flamebite Gloves,Flammenbiss-Handschuhe,焰噬手套
+helmet_champions_mask_name,Champion's Mask,Maske der Champions,勇士面具
+helmet_champions_mask_desc,A masked completed by fragments of former champions.,Eine Maske vollendet durch Fragmente ehemaliger Champions.,一张由历代勇士的碎片补全的面具。
 ,,,
 ,,,
 ,,,
@@ -338,6 +340,8 @@ rapier_runefrost_dagger_name,Runefrost Dagger,Frostrunen-Dolch,符霜匕首
 fist_fist_of_the_evil_spirit_name,Fist of the Evil Spirit,Faust des bösen Geistes,恶灵之拳
 fist_fist_of_the_evil_spirit_desc,A spectral fist that punches faster than eyes can follow.,"Eine geisterhafte Faust, die zuschlägt, als würde die Zeit stillstehen.",一只幽灵之拳，出拳之快，肉眼难以捕捉。
 greatsword_rusty_greatsword_name,Rusty Greatsword,Rostiger Zweihänder,锈蚀巨剑
+spear_catherine_name,Catherine,Catherine,凯瑟琳
+spear_catherine_desc,"A weapon covered in blood roses, created by Margyott in a desperate attempt to save Catherine.",Eine Waffe überzogen mit Blutrosen. Gefertigt von Margyott in einem verzweifelten Versuch Catherine zu retten.,一柄布满血玫瑰的武器，是马尔乔特为拯救凯瑟琳而在绝望中打造之物。
 ,,,
 ,,,
 ,,,
@@ -546,7 +550,7 @@ misc_pale_essence_name,Pale Essence,Bleiche Essenz,苍白精华
 misc_material_cloth_standard_name,Common Cloth,Gewöhnlicher Stoff,普通布料
 misc_material_cloth_standard_desc,A common material used in armor.,Ein gewöhnlicher Stoff für Rüstungen.,制作防具的常见材料。
 misc_blood_altar_heart_of_a_warrior_name,Heart of a Warrior,Herz eines Kriegers,战士之心
-misc_blood_altar_heart_of_a_warrior_desc,Used for sacrifices on blood altars,Wird für Opfer auf Blutaltären verwendet.,用于血祭坛上的献祭
+misc_blood_altar_heart_of_a_warrior_desc,Used for sacrifices on blood altars.,Wird für Opfer auf Blutaltären verwendet.,用于血祭坛上的献祭。
 misc_blood_altar_dry_heart_name,Dry Heart,Trockenes Herz,干枯之心
 misc_blood_altar_dry_heart_desc,Its essence sacrificed to a ritual best left forgotten.,"Ein Relikt, entleert für ein Ritual, das nie hätte vollzogen werden dürfen.",它的精华已献祭给一场本应被遗忘的仪式。
 misc_blood_altar_heart_of_a_warrior_poisoned_name,Heart of a Warrior (poisoned),Herz eines Kriegers (vergiftet),战士之心（中毒）
@@ -600,6 +604,9 @@ misc_gem_big_chaos_name,Large chaos gem,Großer Chaosstein,大型混沌宝石
 misc_gem_small_shard_name,Small gem shard,Kleine Edelsteinscherbe,小型宝石碎片
 misc_gem_standard_shard_name,Gem shard,Edelsteinscherbe,宝石碎片
 misc_gem_big_shard_name,Large gem shard,Große Edelsteinscherbe,大型宝石碎片
+misc_gem_small_pale_name,Small pale gem,Kleiner bleicher Edelstein,小型苍白宝石
+misc_gem_standard_pale_name,Pale gem,Bleicher Edelstein,苍白宝石
+misc_gem_big_pale_name,Large pale gem,Großer bleicher Edelstein,大型苍白宝石
 misc_material_swamp_secretion_name,Swamp secretion,Sumpfsekret,沼泽分泌物
 misc_material_swamp_secretion_desc,A poisonous secretion produced by swamp flies.,"Ein giftiges Sekret, erzeugt von Sumpffliegen.",沼泽飞虫分泌的有毒物质。
 misc_material_poison_gland_name,Poison gland,Giftdrüse,毒腺
@@ -690,6 +697,8 @@ misc_raider_chief_bag_name,Raider Chief Bag,Tasche der Räuberanführerin,掠夺
 misc_raider_chief_bag_desc,A bag full of goodies.,Eine Tasche voller verschiedener Gegenstände.,装满了各种好东西的背包。
 misc_gloom_mask_fragment_name,Gloom Mask Fragment,Fragment der Düstermaske,幽暗面具残片
 misc_gloom_mask_fragment_desc,"A broken piece of the mask once worn by an undying knight, who gave up his humanity for eternal life.","Ein Bruchstück der Maske, getragen von einem unsterblichen Ritter, der seine Menschlichkeit dem ewigen Leben opferte.",一名不死骑士曾佩戴的面具残块，他为求永生舍弃了自己的人性。
+misc_blood_mask_fragment_name,Blood Mask Fragment,Fragment der Blutmaske,血面具碎片
+misc_blood_mask_fragment_desc,A fragment of the mask of a dethroned noble. His hunger for blood could not be satisfied in this world.,Ein Bruchstück der Maske eines entthronten Adeligen. Seine Gier nach Blut konnte in dieser Welt nicht gestillt werden.,一位被废黜贵族的面具碎片。他对鲜血的渴望，在这个世界永远无法满足。
 misc_pale_crystal_piece_name,Pale Crystal Piece,Bleicher Kristallbrocken,苍白水晶碎块
 misc_pale_crystal_piece_desc,An ancient crystal fragment containing immense amounts of Pale Energy.,"Ein uraltes Kristallfragment, erfüllt von immenser Bleicher Energie.",一块蕴含大量苍白能量的远古水晶碎片。
 misc_cedric_customer_name,Cedric's Customer List,Cedrics Abnehmerliste,塞德里克的客户名单
@@ -708,6 +717,26 @@ misc_soul_fragment_oriviel_name,Oriviel's Soul Fragment,Oriviels Seelenfragment,
 misc_soul_fragment_oriviel_desc,Activate the celestial power of the soul fragment to influence a portal into the chaos realm.,"Aktiviere die kosmische Kraft des Seelenfragments, um ein Portal in das Reich des Chaos zu beeinflussen.",激活灵魂碎片中的天界之力，以影响通往混沌之境的传送门。
 misc_junk_name,Junk,Müll,破烂
 misc_junk_desc,Nothing of value,Nichts Wertvolles,毫无价值的东西
+misc_key_margyott_castle_stairs_key_name,Castle Key,Schlossschlüssel,城堡钥匙
+misc_key_margyott_castle_throne_room_key_name,Throne Room Key,Thronsaalschlüssel,王座厅钥匙
+misc_heart_margyott_name,Margyott's Heart,Margyotts Herz,马尔乔特之心
+misc_heart_margyott_desc,The restless soul still remains in its heart.,Die ruhelose Seele verweilt noch immer im Herzen.,不安的灵魂仍留存于这颗心中。
+misc_heart_catherine_name,Catherine's Heart,Catherines Herz,凯瑟琳之心
+misc_heart_catherine_desc,The restless soul still remains in its heart.,Die ruhelose Seele verweilt noch immer im Herzen.,不安的灵魂仍留存于这颗心中。
+misc_key_margyott_castle_library_key_name,Library Key,Schlüssel der Bibliothek,图书馆钥匙
+misc_key_margyott_castle_library_key_desc,Opens a hidden chamber in Margyott's library.,Öffnet eine Tür in Margyotts Bibliothek.,打开马尔乔特图书馆中的一间密室。
+misc_key_quentin_name,Quentin's Key,Quentins Schlüssel,昆廷的钥匙
+misc_key_quentin_desc,The key belongs to the Crossroad Inn.,Der Schlüssel stammt aus der Taverne an der Kreuzung.,这把钥匙属于十字路旅店。
+misc_boat_confirmation_name,Boat Pass,Bootsausweis,船只通行证
+misc_boat_confirmation_desc,Grants the holder permission to use a boat at the harbor.,Gewährt dem Inhaber die Nutzung eines Bootes im Hafen.,持有者可在港口使用船只。
+misc_map_to_secret_isle_name,Map to Secret Isle,Karte zur versteckten Insel,隐秘之岛地图
+misc_map_to_secret_isle_desc,Shows the route to a hidden isle that can be reached by boat.,Weist den Pfad zu einer verborgenen Insel. Mit einem Boot kann man diese erreichen.,标示出通往一座可乘船抵达的隐秘岛屿的航线。
+misc_corrupted_pale_coin_shell_name,Corrupted Shell of a Coin,Korrupte Hülle einer Münze,堕落硬币外壳
+misc_corrupted_pale_coin_shell_desc,A shell forged in desperation. It shapes pale essence into new form.,Eine aus Verzweiflung entstandene Hülle. Mit ihr lässt sich die bleiche Essenz zu neuer Form wandeln.,一枚在绝望中锻造的外壳。它能将苍白精华塑成新的形态。
+misc_blood_rose_name,Blood Rose,Blutrose,血玫瑰
+misc_blood_rose_desc,A rose from another realm. Used for sacrifices on blood altars.,Eine Rose aus einer fremden Ebene. Wird für Opfer auf Blutaltären verwendet.,一朵来自异界的玫瑰。用于血祭坛上的献祭。
+misc_unfinished_mask_name,Unfinished Mask,Unfertige Maske,未完成的面具
+misc_unfinished_mask_desc,An otherworldly mask grown from a tree. It requires powerful fragments to be completed.,"Eine außerweltliche Maske, gewachsen aus der Rinde eines Baumes. Mächtige Fragmente werden benötigt, um sie zu vollenden.",一张从树上长出的异界面具。需要强大的碎片才能补全。
 ,,,
 ,,,
 ,,,
@@ -731,6 +760,15 @@ pale_coin_spellsword_name,Spellsword's Coin,Münze des Schwertmagiers,魔剑士�
 pale_coin_steed_name,Steed's Coin,Münze des Rosses,骏马硬币
 pale_coin_collector_name,Collector's Coin,Münze des Sammlers,收藏家硬币
 ,,,
+pale_one_power_root_name,Pale One's Power,Kraft der Bleichen,苍白者之力
+pale_one_power_wrath_pale_one_name,Pale One's Wrath,Zorn der Bleichen,苍白者之怒
+pale_one_power_sword_pale_one_name,Pale One's Sword,Schwert der Bleichen,苍白者之剑
+pale_one_power_spear_pale_one_name,Pale One's Spear,Speer der Bleichen,苍白者之矛
+pale_one_power_shield_pale_one_name,Pale One's Shield,Schild der Bleichen,苍白者之盾
+,,,
+champion_offering_root_name,Champion of the Gods,Champion der Götter,众神之勇士
+champion_offering_sanctuary_name,Sanctuary of the Gods,Heiligtum der Götter,众神庇护所
+champion_offering_blessing_name,Blessing of the Gods,Segen der Götter,众神的祝福
 ,,,
 ,,,
 ,,,
@@ -745,6 +783,8 @@ interact_socket,Socket into an item,In einen Gegenstand sockeln,镶嵌到物品�
 interact_teleport_eternal_realm,Teleport to the Eternal Realm,Teleport zur Ewigen Ebene,传送至永恒之境
 interact_open_sealed_doors,Open magically sealed doors,Öffnet magisch verschlossene Türen,开启被魔法封印的门
 interact_reset_attribute_points,Reset attribute points,Setzt die Attributpunkte zurück,重置属性点
+interact_corrupted_shell_pale_coin,Shape pale essences,Bleiche Essenzen wandeln,塑形苍白精华
+interact_corrupted_shell_pale_coin_essence_info,Pale Essences:,Bleiche Essenzen:,苍白精华：
 ,,,
 ,,,
 ,,,
@@ -848,6 +888,7 @@ skill_missile_ice_spikes_retaliation_2,Ice Spikes,Eisstacheln,冰刺
 skill_missile_rakshas_lightning,Rak'Sha's Lightning,Rak'Shas Blitz,拉克沙之雷
 skill_summon_rakshas_lightning,Rak'Sha's Lightning,Rak'Shas Blitze,拉克沙之雷
 skill_buff_bleeding_cuts,Bleeding Cuts,Blutende Wunden,流血切割
+skill_buff_vampiric_cuts,Vamiric Strength,Vampirische Stärke,吸血之力
 skill_summon_crushing_stones,Crushing Stones,Steineruption,粉碎之石
 skill_summon_stone_eruption,Stone Eruption,Steinausbruch,岩石爆发
 skill_missile_skysplitter_rain,Split the sky,Den Himmel spalten,裂空
@@ -967,12 +1008,15 @@ skill_shadow_crow_step,Step of the Shadow Crow,Schritt der Schattenkrähe,影鸦
 skill_cast_flame_spark,Flame Spark,Feuerfunke,烈焰火花
 skill_piercing_strike,Piercing Strike,Durchdringender Hieb,穿刺打击
 skill_summon_timestop,Timestop,Zeitstopp,时间停止
+skill_pale_one_wrath,Wrath of the Pale Ones,Zorn der Bleichen,苍白者之怒
+skill_summon_pale_spear,Pale One's Spear,Speer der Bleichen,苍白者之矛
 ,,,
 ,,,
 ,,,
 ,,,
 --SKILL INFO TEXTS,,,
 skill_info_buff_bleeding_cuts,Drains your health for a higher chance to inflict bleed on hit.,Zieht deine Lebenspunkte ab für eine höhere Chance auf Blutung bei einem Treffer.,持续消耗生命值，换取更高的击中流血几率。
+skill_info_buff_vampiric_cuts,Drains your health for increased skills.,Zieht deine Lebenspunkte ab für verbesserte Fertigkeiten.,消耗你的生命以强化技能。
 skill_info_air_pull,Pulls enemies towards you.,Zieht Gegner an dich heran.,将敌人拉向你。
 skill_info_crush_all,Sacrifice life points and deal damage equal to 15% of the target's HP.,Opfere Lebensenergie und ziehe Gegnern in Reichweite 15% ihrer Lebensenergie ab.,牺牲生命值，造成相当于目标15%生命值的伤害。
 skill_info_missile_marked_shot,Marks enemies to receive double damage.,Markiert Gegner welche 2x Schaden erhalten.,标记敌人，使其受到双倍伤害。
@@ -1070,3 +1114,5 @@ skill_info_summon_spirit_spear,Summon a ghostly spear to strike down your enemie
 skill_info_summon_moon_sickles,Summon moon sickles that slice toward your enemies.,"Beschwöre Mondsicheln, die auf deine Feinde zufliegen.",召唤月镰，飞旋着斩向敌人。
 skill_info_piercing_strike,A heavy strike with a chance to pierce your foe's defense.,"Ein schwerer Hieb mit der Chance, die Verteidigung deines Gegners zu durchdringen.",沉重的一击，有几率穿透敌人的防御。
 skill_info_summon_timestop,A mighty skill to stop most enemies and missiles.,"Eine mächtige Fähigkeit, die die meisten Gegner und Geschosse stoppt.",强大的技能，可使大多数敌人和飞弹停滞。
+skill_info_pale_one_wrath,Consume 5 Pale Essences to enhance your power for a moment.,"Absorbiere 5 Bleiche Essenzen, um deine Kraft für einen Moment zu verstärken.",消耗 5 个苍白精华，短暂强化你的力量。
+skill_info_summon_pale_spear,A holy spear infused with the essence of the Pale Coins.,"Ein heiliger Speer, der aus der Essenz der Bleichen Münzen entstand.",一柄注入了苍白硬币精华的圣矛。

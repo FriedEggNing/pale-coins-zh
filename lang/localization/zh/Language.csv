@@ -144,6 +144,9 @@ ui_amount_selection_selling,How many items do you want to sell?,Wie viele möcht
 ui_amount_selection_buying,How many items do you want to buy?,Wie viele möchtest du kaufen?,你想购买多少个？
 ui_amount_selection_stash,How many items do you want to stash?,Wie viele möchtest du verstauen?,你想存入多少个？
 ui_amount_selection_take_out,How many items do you want to take out?,Wie viele möchtest du herausnehmen?,你想取出多少个？
+ui_pale_coin_tree_pale_coin_tree_standard,Pale Coins,Bleiche Münzen,苍白硬币
+ui_pale_coin_tree_pale_coin_tree_pale_one,Pale One's Path,Bleicher Pfad,苍白者之路
+ui_pale_coin_tree_pale_coin_tree_champion,Champion's Path,Champions Pfad,勇士之路
 ,,,
 ,,,
 ui_summon_status_hp,Health,Lebenspunkte,生命
@@ -175,6 +178,7 @@ ui_inventory_sell_junked_items,Hold ###input.INPUT_INVENTORY_ITEM_JUNK### to sel
 ,,,
 ui_inventory_show_hide_junked_items,###input.INPUT_INVENTORY_ITEM_JUNK### show/hide junk items,###input.INPUT_INVENTORY_ITEM_JUNK### Müll aus-/einblenden,###input.INPUT_INVENTORY_ITEM_JUNK### 显示/隐藏垃圾物品
 ui_inventory_show_hide_locked_items,###input.INPUT_INVENTORY_ITEM_LOCK### show/hide locked items,###input.INPUT_INVENTORY_ITEM_LOCK### gesperrte Gegenstände aus-/einblenden,###input.INPUT_INVENTORY_ITEM_LOCK### 显示/隐藏锁定物品
+ui_dialogue_speed_skip,Hold ###input.INPUT_ACTION### + ###input.INPUT_SKILL_SECONDARY### to skip,"Halte ###input.INPUT_ACTION### + ###input.INPUT_SKILL_SECONDARY###, um zu überspringen",按住 ###input.INPUT_ACTION### + ###input.INPUT_SKILL_SECONDARY### 跳过
 ,,,
 ui_inventory_sort_newest,Sort by: Newest,Sortieren nach: Neueste,排序：最新
 ui_inventory_sort_damage,Sort by: Damage,Sortieren nach: Schaden,排序：伤害
@@ -189,6 +193,8 @@ ui_inventory_show_blueprints,Filter: Blueprints,Filter: Anleitungen,筛选：图
 ui_inventory_show_gems,Filter: Gems,Filter: Edelsteine,筛选：宝石
 ui_inventory_show_gems_skill,Filter: Skill Gems,Filter: Edelsteine (Fähigkeiten),筛选：技能宝石
 ui_inventory_show_quest,Filter: Quest Items,Filter: Schlüsselgegenstände,筛选：任务物品
+,,,
+ui_inventory_item_collected,collected,gesammelt,已收集
 ,,,
 ,,,
 ui_loot_filter_rarity,Item Rarity,Qualität,物品稀有度
@@ -504,6 +510,12 @@ chance.on_perfect_block.skill,#1% Chance to cast #2 on Perfect Block,#1% Chance 
 chance.on_deal_damage_with_skill.skill,#1% Chance to cast #2 on dealing Damage with #3,#1% Chance zugefügtem Schaden mit #3 die Fähigkeit #2 zu wirken,用 #3 造成伤害时有 #1% 几率施放 #2
 chance.on_deal_damage_with_damage_type.skill,#1% Chance to cast #2 on dealing Damage with #3,#1% Chance zugefügtem Schadenstyp #3 die Fähigkeit #2 zu wirken,用 #3 造成伤害时有 #1% 几率施放 #2
 ,,,
+permanent_skill.unlock,Grants skill #skill_name,Neue Fähigkeit #skill_name,获得技能 #skill_name
+skill.bonus,Bonus to #skill_name: #bonuses,Bonus auf #skill_name: #bonuses,#skill_name 加成：#bonuses
+skill.bonus.damage_percent,+#value% Damage,+#value% Schaden,+#value% 伤害
+skill.bonus.damage_reduction_percent,-#value% Damage Taken,-#value% erlittener Schaden,-#value% 所受伤害
+skill.bonus.movement_speed,+#value% Movement Speed Bonus,+#value% Geschwindigkeitsbonus,+#value% 移动速度加成
+,,,
 ,,,
 damage_format,#number #damage_type,#number #damage_type,#number #damage_type
 ,,,
@@ -521,6 +533,9 @@ passive.pale_coin.no_move_speed_penalty,Armor no longer decreases the movement s
 passive.endless_arrows,Endless Arrows,Endlose Pfeile,无尽箭矢
 passive.artefacts.add_slot,Equip one more artefact,Rüste ein weiteres Artefakt aus,可额外装备一件神器
 passive.socket.magic_skill_gems,Allows to socket magic skill gems,Erlaubt das Sockeln von magischen Fähigkeitensteinen,可镶嵌魔法技能宝石
+passive.pale_one_power.absorb_pale_essence,Absorb Pale Essences from enemies,Absorbiere Bleiche Essenzen von Gegnern,从敌人身上吸收苍白精华
+passive.sanctuary_of_gods,Limit received damage from a single hit to 50% of maximum health,Limitiert den erlittenen Schaden eines einzelnen Treffers auf 50% des maximalen Lebens,单次受到的伤害最多为最大生命值的 50%
+passive.blessing_of_gods,Short invincibility after taking a hit,Kurze Unverwundbarkeit nach einem Treffer,受击后获得短暂无敌
 ,,,
 --BONUS,,,
 chance.critical,+#amount_percent% Critical Hit Chance,+#amount_percent% Chance auf kritischen Treffer,+#amount_percent% 暴击几率
@@ -529,6 +544,9 @@ bonus.chance.bleed,+#amount% Bleed Damage Chance,+#amount% Chance auf Blutungssc
 bonus.damage.elemental,+#amount Elemental Damage,+#amount Elementarschaden,+#amount 元素伤害
 bonus.damage.physical,+#amount Physical Damage,+#amount physischer Schaden,+#amount 物理伤害
 bonus.damage.taken.decrease,-#amount% Damage Taken,-#amount% erlittener Schaden,-#amount% 所受伤害
+bonus.speed.movement,+#amount% Movement Speed Bonus,+#amount% Geschwindigkeitsbonus,+#amount% 移动速度加成
+bonus.speed.attack,+#amount% Attack Speed Bonus,+#amount% Angriffsgeschwindigkeit,+#amount% 攻击速度加成
+bonus.absorbtion.pale_essence.chance,+#amount_percent% chance to absorb a Pale Essence on kill,+#amount_percent% Chance auf Bleiche Essenz je Kill,+#amount_percent% 击杀时吸收苍白精华的几率
 ,,,
 status.bonus.hp,+#amount Health,+#amount Lebenspunkte,+#amount 生命
 status.bonus.stamina,+#amount Stamina,+#amount Ausdauer,+#amount 精力
@@ -614,6 +632,7 @@ ui_interaction_press_e,Press E,Drücke E,按 E
 ui_interaction_inspect,Inspect,Untersuchen,检查
 ui_interaction_pick_up,Pick up,Aufheben,拾取
 ui_interaction_open,Open,Öffnen,打开
+ui_interaction_unlock,Unlock,Aufschließen,解锁
 ui_interaction_open_use_skeleton_key,Use Skeleton Key,Skelettschlüssel verwenden,使用万能钥匙
 ui_interaction_open_use_lockpick,Use Lockpick,Dietrich verwenden,使用撬锁器
 ui_interaction_use,Use,Benutzen,使用
@@ -621,7 +640,9 @@ ui_interaction_use_scroll,Use Scroll,Schriftrolle benutzen,使用卷轴
 ui_interaction_cook,Cook,Kochen,烹饪
 ui_interaction_place_staff,Use Dimensional Staff of Chaos,Stab der Chaosdimension verwenden,使用混沌次元法杖
 ui_interaction_open_portal,Open Portal,Portal öffnen,开启传送门
+ui_interaction_take_heart,Take Heart,Herz nehmen,取走心脏
 ui_open_door_lockpick,Use lockpick,Dietrich benutzen,使用撬锁器
+ui_place_tablets,Place Stone Tablet,Steintafel einsetzen,放置石板
 ui_interaction_locked,Locked,Verschlossen,已上锁
 ui_interaction_locked_required_dex,DEX required to pick this lock,Geschick zum Knacken nötig,需要敏捷才能撬开此锁
 ui_interaction_locked_requires_lockpick,Lockpick required,Dietrich benötigt,需要撬锁器
@@ -639,9 +660,15 @@ ui_teleport_tutorial_menu_inventory,Item Tutorial,Gegenstands-Tutorial,物品教
 ui_open_door,Open,Öffnen,打开
 ui_map_exit,Exit,Verlassen,离开
 ui_map_enter,Enter,Betreten,进入
+ui_map_to_wasteland,Enter Wasteland,Ödland betreten,进入荒地
+ui_map_to_castle,Enter Castle,Schloss betreten,进入城堡
 ui_map_enter_jump,Jump down,Herunterspringen,跳下
 ui_map_up,Up,Nach oben,向上
 ui_map_down,Down,Nach unten,向下
+ui_map_down_to_harbor,To the harbor,Zum Hafen,前往港口
+ui_map_leave_harbor,Leave harbor,Hafen verlassen,离开港口
+ui_map_boat_to_secret_isle,Sail to Secret Isle,Zur versteckten Insel segeln,航向隐秘之岛
+ui_map_boat_to_harbor,Sail to harbor,Zum Hafen segeln,航向港口
 ui_map_exit_tutorial,Go to Tutorial,Tutorial betreten,前往教程
 ui_map_exit_tutorial_skip,Skip Tutorial,Tutorial überspringen,跳过教程
 ui_map_exit_teleport,Teleport,Teleportieren,传送
@@ -653,6 +680,7 @@ ui_interaction_champions_coin_goddess,Deliver to the Goddess,der Göttin überbr
 ui_interaction_champions_coin_claim,Claim,Beanspruchen,领取
 ui_interaction_use_rope,Lower the rope,Seil herunterlassen,放下绳索
 ui_attribute_reset_confirm,Reset Attribute Points,Attributpunkte zurücksetzen,重置属性点
+ui_corrupted_shell_create_pale_coin,Form a Pale Coin (100 Essences),Bleiche Münze formen (100 Essenzen),凝成一枚苍白硬币（100 精华）
 ,,,
 ,,,
 --MAIN MENU,,,
@@ -674,6 +702,7 @@ ui_menu_credits_marketing,marketing by,Marketing,市场推广
 ui_menu_credits_localization,localization by,Übersetzung,本地化
 ui_menu_back,Back,Zurück,返回
 ui_menu_cancel,Cancel,Abbrechen,取消
+ui_menu_close,Close,Schließen,关闭
 ui_menu_options,Game Options,Optionen,游戏设置
 ui_options_menu_graphics,Graphics,Grafik,图像
 ui_options_menu_audio,Audio,Audio,音频
@@ -954,7 +983,10 @@ ui_game_mode_endless_tower_difficulty_standard,Standard,Standard,标准
 ui_game_mode_endless_tower_difficulty_hard,Hard,Schwer,困难
 ui_game_mode_endless_tower_start_options,Starting Options,Startoptionen,初始选项
 ui_game_mode_endless_tower_next_level,Next Level,nächstes Level,下一层
+ui_game_mode_endless_tower_return_to_city,Return to Dhul'oq,zurück nach Dhul'oq,返回杜尔奥克
+ui_game_mode_endless_tower_blocked_by_pale_one,A powerful force prevents you from ascending further,Eine gewaltige Macht blockiert die nächste Ebene,一股强大的力量阻止你继续向上
 ui_game_mode_endless_tower_level,Tower Level,Turmlevel,塔层
+ui_unbound_tower_level,Plane,Ebene,位面
 ,,,
 ,,,
 ui_game_mode_speedrun,Speedrun,Speedrun,竞速
@@ -1238,6 +1270,10 @@ npc_lyrak,Lyrak,Lyrak,莱拉克
 npc_marvin,Marvin,Marvin,马文
 npc_thorald,Thorald,Thorald,索拉尔德
 npc_goblin_arena_master,Old Goblin,Alter Goblin,老哥布林
+npc_margyott,Margyott,Margyott,马尔乔特
+npc_catherine,Catherine,Catherine,凯瑟琳
+npc_capital_guard_harbor,Harbor Guard,Hafenwache,港口卫兵
+npc_mask_tree,Tree of Masks,Baum der Masken,面具之树
 ,,,
 ,,,
 ,,,
@@ -1256,6 +1292,7 @@ boss_orc_chief,Orcish Chieftain,Orkischer Häuptling,兽人酋长
 npc_skeleton_king_weynard,King Weynard II,König Weynard II,韦纳德二世国王
 boss_eye_of_secrets,Eye of Secrets,Auge der Geheimnisse,秘密之眼
 boss_pale_one,The Pale One,Der Bleiche,苍白者
+boss_pale_one_prime,The Pale One (Prime),Der Bleiche (Wahre Kraft),苍白者（本源）
 boss_undead_knight_sirynir,Undead Knight Sirynir,Untoter Ritter Sirynir,不死骑士西里尼尔
 boss_carim,Carim - Lord of Blood,Carim - Herr des Blutes,卡里姆——鲜血之主
 npc_raider_big_guy,Big Guy,Der Dicke,大块头
@@ -1264,6 +1301,7 @@ npc_grad_laq_he,High Priest of Dhul'oq,Hoher Priester von Dhul'oq,杜尔奥克�
 boss_gloom_hunter,Gloom Hunter,Düsterer Jäger,幽暗猎手
 boss_rhoga_savage_leader,Tribal Chieftain,Häuptling der Wilden,部族酋长
 boss_avatar_of_oriviel,Avatar of Oriviel,Oriviels Avatar,奥里维尔的化身
+boss_knight_of_war,Knight of War,Rittes des Krieges,战争骑士
 ,,,
 ,,,
 ,,,
@@ -1309,6 +1347,11 @@ region_name_varethraen,Varethraen,Varethraen,瓦雷斯兰
 region_name_ruined_temple,Ruined Tower,Verfallener Turm,废弃之塔
 region_name_capital_fresteks_collection,Baron Frestek's Collection,Baron Fresteks Sammlung,弗雷斯泰克男爵的收藏
 region_name_rhoga_tree_inside,Old Rhoga Tree,Alter Rhoga Baum,罗加古树
+region_name_vampire_castle,Margyott's Castle,Margyotts Schloss,马尔乔特城堡
+region_name_pit_corpses,Pit of Corpses,Schlund der Leichen,尸骸之坑
+region_name_catacombs_corpses,Catacombs of Corpses,Katakomben der Leichen,尸骸地下墓穴
+region_name_rhoga_ice_cavern,Rhoga Caverns,Rhoga Höhle,罗加洞窟
+region_name_rhoga_swamp_cave,Swamp Cave,Sumpfhöhle,沼泽洞穴
 ,,,
 ,,,
 ,,,
@@ -1336,10 +1379,13 @@ teleport_location_teleport_marin_cliffs,Marin Cliffs,Marin Klippen,马林悬崖
 teleport_location_teleport_lake_tower,Lake Tower,Turm am See,湖畔之塔
 teleport_location_teleport_northern_mountain_pass_bandit_throne,Bandit Camp,Banditenlager,强盗营地
 teleport_location_teleport_rhoga_swamp,Rhoga Swamp,Rhogasumpf,罗加沼泽
+teleport_location_teleport_rhoga_mountain_foot,Rhoga Mountain Foot,Rhoga Gebirge,罗加山脚
 teleport_location_teleport_erstadt_route,Road to Erstadt,Straße nach Erstadt,埃尔施塔特之路
 teleport_location_teleport_volcano,Volcano,Vulkan,火山
 teleport_location_teleport_floating_city,Floating City,Schwebende Stadt,浮空城
 teleport_location_teleport_varethraen,Varethraen,Varethraen,瓦雷斯兰
+teleport_location_teleport_margyott_castle_outside,Margyott's Castle,Margyotts Schloss,马尔乔特城堡
+teleport_location_teleport_catacombs_corpses,Catacombs of Corpses,Katakomben der Leichen,尸骸地下墓穴
 ,,,
 ,,,
 ,,,
@@ -1393,3 +1439,9 @@ ui_dialogue_hint_skill_magic_summon_mastery_20,+20% increased summon damage and 
 ,,,
 ui_dialogue_hint_skill_lockpicking,Lets you pick locks using lockpicks,Ermöglicht das Öffnen von Schlössern mit Dietrichen,可使用撬锁器开锁
 ui_dialogue_hint_skill_missile_aiming_20,-20% spread when firing a ranged attack,-20% Streuung beim Schießen,远程攻击散布-20%
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,

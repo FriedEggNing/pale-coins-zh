@@ -4,6 +4,7 @@ action,action-60c16480-3283-662f-72dd-933e6552b6a8,"I am #:Veskar:#, a bard of t
 action,action-291ecdd7-543e-71e0-9711-27e9698a7bd9,May I help you with something?,有什么我能帮你的吗？
 option,choice-d92b19c1-7524-35cd-8d5d-6ca4db431964,What are you doing?,你在做什么？
 option,choice-b5a6b669-4817-629c-1f05-9b44b556095a,Do you miss your family?,你想念你的家人吗？
+option,choice-7d81faf0-ff88-b7fd-2ec8-752132f55ad4,Glen said you're stuck here for good.,格伦说你们要永远困在这里了。
 option,choice-8803f2a5-4584-b7f9-da49-4ff693b5a64d,You have been in the capital lately?,你最近去过王都？
 option,choice-a7d1f4e5-64b8-8d4a-2a6e-cb6d06616028,Do you know how I can get into the cepital?,你知道我要怎么才能进入王都吗？
 option,choice-75da1a5b-ba3b-bed2-39d3-32349bb55d78,See you later!,回头见！
@@ -24,3 +25,6 @@ I hoped to find a medicine in the capital, but they seemed to not know the illne
 我本指望能在王都找到药，可他们似乎根本不认识这种病。"
 action,action-88c2a74a-970e-8580-11d0-5fffae4f5d90,"Maybe, the wizards can help me, but they are out of reach for me.",也许法师们能帮我，但我根本接触不到他们。
 action,action-358a5c3b-7b54-0081-69ec-c6665f58c71a,"There's no way I'll make it past the Marin cliffs, as I ain't a fighter.",我不会武艺，绝无可能闯过马林悬崖。
+action,action-12c13828-5eb5-01f0-72eb-8ff280068bfb,Glen thinks the Icefall Passage won't ever open up again.,格伦觉得冰瀑通道再也不会打开了。
+action,action-4975d0b3-44a1-dd15-9291-6abc462be429,"However, the ice has to melt someday, right?",可冰总有一天得化掉，对吧？
+action,action-e19fdcee-848f-5ecf-03ea-3a1bff4ab2cd,"I am sure it will, and I am going to see my family again.",我相信会的，我一定能再见到家人。

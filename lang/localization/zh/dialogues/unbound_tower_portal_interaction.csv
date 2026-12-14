@@ -1,0 +1,14 @@
+type,id,text,zh
+action,action-6ecee8a6-da9b-3a02-5b5a-5fc13107418c,*the Pale Essences react to the presence of the portal,*苍白精华对传送门的存在有了反应
+action,action-623c7def-e0c7-436b-1029-7fdfb42e4f91,*the portal calls for essences,*传送门渴求精华
+option,choice-318f7c00-481d-25f3-0e98-57330ed8eb8e,Open the portal (offer Pale Essences),开启传送门（献上苍白精华）
+option,choice-7f456a5d-2dd7-6938-298c-b1b4a5c7e90d,Open the portal (use Champion's Mask),开启传送门（使用勇士面具）
+option,choice-fe6e4706-b465-7cec-711c-b8aa6980d1c7,Leave...,离开……
+option,choice-b859a559-f091-81eb-338b-7badead00c45,Plane 1 (1 essence),位面 1（1 精华）
+option,choice-efdf81b5-012a-7654-baf9-7cf48ccc298e,Plane 10 (5 essences),位面 10（5 精华）
+option,choice-0768bdac-5188-4e9c-88ec-b1093ff669a1,Plane 25 (10 essences),位面 25（10 精华）
+option,choice-b3bb7ea7-6cc3-47b7-281d-a4fc248942e9,Plane 50 (20 essences),位面 50（20 精华）
+option,choice-67ccfd8d-0ee8-ef41-eb4c-7e0aa94f0dfa,Plane 75 (30 essences),位面 75（30 精华）
+option,choice-7c0c1939-4c0c-65a2-d390-0f6c2700f120,Plane 95 (50 essences),位面 95（50 精华）
+option,choice-545a247d-8b7f-cdd8-0722-9f01b330ac35,back...,返回……
+action,action-283557b0-8da1-d142-903a-97f2b243bc48,*Ein Portal in die höchste Ebene öffnet sich,*通往最高位面的传送门打开了

@@ -3,7 +3,7 @@
 《Pale Coins》完整简体中文汉化包。界面、物品、任务、全部对话均已翻译，约 4 万字。
 
 A complete Simplified Chinese localization pack for
-[Pale Coins](https://store.steampowered.com/app/2438330/Pale_Coins/) (v1.1.4).
+[Pale Coins](https://store.steampowered.com/app/2438330/Pale_Coins/) (v1.2.1).
 
 > 已获得作者 Lukas Irzl 许可公开发布。
 > Released publicly with the permission of the developer, Lukas Irzl.

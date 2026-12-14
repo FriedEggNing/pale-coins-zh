@@ -12,6 +12,8 @@ option,choice-66a20c50-3264-e809-1837-c7e57c6ea342,What do you eat around here?,
 option,choice-b631b33f-3ff6-406b-d73a-e263c88fd062,Do you still need something to eat?,你还需要吃的吗？
 option,choice-fb6f8853-ed4a-0978-9e81-99a7414d5328,What can you teach me?,你能教我什么？
 option,choice-6ad40c2a-b6fe-9f3c-a33a-9b81636f22fc,What do you know about the people in the swamp?,关于沼泽里的那些人，你知道些什么？
+option,choice-fa6df132-6825-d864-7a2b-e6dc7fa42624,Have you seen a guy called Quentin?,你见过一个叫昆廷的人吗？
+option,choice-53ca32d6-af2d-6480-e551-9d194482dbe2,Quentin is impaled deep in the swamp.,昆廷被钉死在沼泽深处了。
 option,choice-b6e98cfc-2e95-a498-9d49-18cdd375aaf9,Do you know how to access the temple?,你知道怎么进入神殿吗？
 option,choice-a4c2b1db-9817-4fa2-c535-346c12b5187f,Do you know where to get the heart of a warrior?,你知道去哪儿弄一颗战士之心吗？
 option,choice-5a31bb0b-c7d4-f50f-9c72-0ed9d29e3cdf,Let's poison this heart.,我们来给这颗心下毒吧。
@@ -78,3 +80,14 @@ action,action-8210e6e1-29c3-c850-9a42-80b266635e22,"As far as I know, the temple
 action,action-4ab7b014-0e71-32e5-9064-c8568ed52e74,"Unless you get a spell on how to break the seal, you'll have to deal with the cult leader.",除非你搞到能破解封印的法术，否则你就得去跟那个邪教头目打交道。
 action,action-7f4d4b76-5e90-f99a-72a4-6a27a2b95660,"Turns out, you can mix frogmen poison glands with firebombs.",原来蛙人的毒腺可以和火焰炸弹混在一起用。
 action,action-10f0cf09-670f-2f3e-cdc8-1bf291854076,"The blast weakens because of the poison fluid, but it releases a toxic cloud on impact.",毒液会让爆炸的威力变弱，但炸弹落地时会释放出一团毒云。
+action,action-05b42683-37a7-a651-22b6-8dd0b0d27190,Sure thing. A blonde fella came by a while ago.,当然见过。前阵子有个金发小子来过。
+action,action-0cabacbc-39b1-d675-1816-2f6145d0f611,"However, he didn't return yet.
+I wonder what he's doing in the swamp.","不过他还没回来。
+真不知道他在沼泽里干什么。"
+action,action-bbfaf91b-c233-0fc2-4f98-549ff7c5850e,"What?! Impaled?
+That's disgusting!","什么？！被钉死了？
+太恶心了！"
+option,choice-91f2f884-e2ac-4cc4-852d-1ac05411a458,Who could have done that?,会是谁干的？
+action,action-56b4621f-85d3-5575-b975-fb3b97fe6c4d,"I don't know.
+Not even the cultists would do that.","我不知道。
+连那帮邪教徒都不会干这种事。"

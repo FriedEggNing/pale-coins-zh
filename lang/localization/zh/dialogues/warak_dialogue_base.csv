@@ -83,7 +83,7 @@ option,choice-a12383bb-8e23-3197-2e3f-101a5760e2fe,I have the Arcanum Sanguis wi
 option,choice-9b8a0be5-3160-3fdd-ce49-b3941675220c,May I get access to the library for investigations?,我能进图书馆调查吗？
 option,choice-626b99b1-0292-a34f-22ad-7e9c42e9da31,That's all I wanted to know.,我想知道的就这些。
 action,action-e11c626a-f13a-0f16-f29d-64fc78892ce4,"I don't know.
-It has never been in my interested to study the book.","我不知道。
+It has never been in my interest to study the book.","我不知道。
 我从来没兴趣研究那本书。"
 action,action-cd8b8845-fc12-067d-56b5-537b67abf93d,Only Lyrak and the elder studied the book.,只有莱拉克和长老研究过那本书。
 action,action-36388e22-757f-dc74-e371-c4af44d04898,"Nothing unusual, as far as I am concerned.",依我看，没什么异常。

@@ -1,4 +1,4 @@
-,en,de,zh
+key,en,de,zh
 quest_test_1,Quest Test 1,Quest Test 1,任务测试1
 quest_test_1_info_1,This is just an information,Das ist nur eine Information,这只是一条信息
 quest_test_1_info_2,Yet another information. But this time a very long Information to see if there's a problem with line breaks.,"Eine weitere Information. Aber diesmal eine sehr lange Information, um sicherzustellen, dass es keine Probleme mit Zeilenumbrüchen gibt.",又是一条信息。不过这次是一条很长的信息，用来测试换行是否存在问题。
@@ -288,3 +288,7 @@ quest_below_grenmark_received_notes,The Keeper of Knowledge was able to decipher
 quest_below_grenmark_tome_info,The tome revealed that Varethraen was a city guarded by watchtowers. One of which led to a sanctuary accessible only with four keys held by the bell keepers.,"Der Foliant enthüllte, dass Varethraen eine von Wachtürmen umgebene Stadt war. Einer der Türme führte zu einem Heiligtum, das nur mit vier Schlüsseln zugänglich war, die die Glockenwärter besaßen.",古籍揭示，瓦雷斯兰曾是一座由瞭望塔守卫的城市。其中一座塔通往一处圣所，只有用守钟人持有的四把钥匙才能进入。
 quest_below_grenmark_renbrand_key,"Renbrand handed me the key of a bellkeeper after I showed him the notes left by his former commander, Sirynir.","Renbrand gab mir den Schlüssel eines Glockenwärters, nachdem ich ihm die Notizen seines früheren Kommandanten Sirynir gezeigt hatte.",我向伦布兰德出示了他前任指挥官西里尼尔留下的笔记，他便把一名守钟人的钥匙交给了我。
 quest_below_grenmark_entered_city,I was able to open the stone door with four keys of the bellkeepers.,Ich konnte die steinerne Tür mit vier Schlüsseln der Glockenwärter öffnen.,我用守钟人的四把钥匙打开了那扇石门。
+,,,
+,,,
+,,,
+,,,

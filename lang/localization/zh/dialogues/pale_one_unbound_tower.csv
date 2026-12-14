@@ -1,0 +1,32 @@
+type,id,text,zh
+action,action-22ce3190-7673-ad71-eea5-b59bb6f7231d,???,???
+action,action-37e132ec-1410-7c09-ec0b-439c5dbb4ebb,???,???
+action,action-d9b3cb0b-fad9-1f73-8807-e1cf251b366c,A new Champion stands before me.,一位新的勇士站在我面前。
+action,action-dc836be8-6093-63f0-d1a0-253c23061190,Then my brother is no more.,那么，我的兄弟已不复存在。
+action,action-06e3e7ed-b65e-45ab-930d-95ef8195f287,"What brings you to me, human?",你为何来到我面前，人类？
+option,choice-11737651-13ec-c7ee-35b2-6f3f57fd0376,I have questions.,我有问题要问。
+option,choice-6dde85d0-14f5-4ef7-378f-42f4e24bc832,I just want to fight.,我只想一战。
+action,action-202c985a-0e02-926d-6e87-b6dd8fd2c212,"You are a fool, mere human.",你真是个蠢货，区区人类。
+action,action-cc1cb868-f364-24d0-bf95-fd6391b8f535,Go ahead.,问吧。
+option,choice-3547d9a4-4e1e-33d7-a390-c4537a74397b,Who are you?,你是谁？
+option,choice-c9e75dc9-91ef-17b4-ee4f-d8e0a6a60640,What happened to your brother?,你的兄弟发生了什么？
+option,choice-6f744ae4-5924-844c-36d8-c8d5e6397564,Why did you create the Pale Coins?,你们为什么要创造苍白硬币？
+option,choice-aab57066-53ff-0041-4ce3-b4df7ef78ce8,That's enough.,够了。
+action,action-617d92a3-8e39-c7cf-a1ed-e6a965a620fc,"It should be obvious.
+I am one of the pinnacles of creation. I am among those who stand above gods.","这还不明显吗。
+我是造物的巅峰之一。我位列于凌驾众神之上者。"
+action,action-0429ced3-0f0a-2000-ff39-8a7a234c897d,I am one of the Pale Ones.,我是苍白者之一。
+action,action-66864db8-e9b1-088c-3e75-e7a4c322582f,He struck down countless who sought the First Coin.,他击倒了无数追寻第一枚硬币的人。
+action,action-609cbd60-aafc-7e69-614c-ca73844e74e5,"However, his beliefs diverged from ours.
+When some of our brothers tried to intervene, he struck them down as well, which left him weakened.","然而，他的信念与我们相左。
+当我们的几位兄弟试图干预时，他也将他们击倒，这让他元气大伤。"
+action,action-9ea443d0-cdba-cf0b-fb40-78efea868116,"Eventually, this became tedious, and we sought amusement elsewhere.",最终，这变得乏味，我们便去别处寻找乐子。
+action,action-26a1ccac-0827-f21a-a7f2-dc9770697d18,"Once we understood the extent of our power, we created the coins as a test.",当我们明白了自身力量的边界，便创造了这些硬币作为试验。
+action,action-6971a912-9e96-6609-4500-b7afbbda3fdb,The First Coin proved to be a failure. It drew power only from ourselves.,第一枚硬币是个失败品。它只能从我们自身汲取力量。
+action,action-ef29fd91-bfe9-4739-ad71-92bea2e60d90,"Our next step was to create the other coins, which successfully drew power from the essence of life itself.",我们的下一步是创造其余的硬币，它们成功地从生命本身的精华中汲取了力量。
+action,action-2ff46c5f-dbc2-1ea1-b6ee-cc7e962ad6d8,"Your foolish kind believed it to be a gift, while we enjoyed your world falling into chaos.",你们这些愚蠢的种族把它当作恩赐，而我们则欣赏着你们的世界陷入混乱。
+action,action-2da1bbbd-7451-a8a6-ddea-be68d7f2ed17,Very well.,很好。
+action,action-8a039f7e-bb0d-061a-6522-c410b05981ab,"Tell me, Champion. What will you do now?",告诉我，勇士。你现在打算怎么做？
+option,choice-726b96ec-f947-2b3d-05b7-1491630da035,I will fight you.,我要与你一战。
+option,choice-c75693c1-1855-2975-845a-b1402460b3bf,I will leave this place.,我会离开这里。
+action,action-2da6bac3-09eb-726f-f867-6cfda082984a,So be it.,那便如此吧。

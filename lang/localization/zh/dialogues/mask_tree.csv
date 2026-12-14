@@ -1,0 +1,8 @@
+type,id,text,zh
+action,action-3c2314d9-3c9f-6866-2d62-8769c2eba63d,*You feel as if the tree is staring at you.,*你感觉这棵树似乎在盯着你。
+option,choice-b22f4bf7-255f-5dd4-f9bc-6720a22db48f,Complete Mask,补全面具
+option,choice-52a795b8-aa7c-e08a-23d3-d96b296bc27b,leave...,离开……
+action,action-d24d6c41-38b2-49a5-ab14-f28aae653f50,*The tree reacts to the unfinished mask.,*这棵树对未完成的面具有了反应。
+action,action-5fd6425c-db47-9b37-6564-c5223fdc8ff5,*The mask calls for a fragment formed by blood,*面具渴求一块由鲜血凝成的碎片
+action,action-51d6f833-c9de-da04-662c-720acc868003,*The mask calls for a fragment formed by sacrificing humanity itself,*面具渴求一块以献祭人性本身而成的碎片
+action,action-65b7bbf5-95ef-42b2-e985-b4ed1e2872a5,*The fragments form a new mask.,*碎片聚合成了一张新的面具。

@@ -153,3 +153,47 @@
 | Novice (学院) | 见习生 |
 
 未收录的专有名词：选择贴合语境的译名并全文保持一致，音译人名用常见汉字。完成后在报告中列出你新定的译名（EN → ZH）。
+
+## v1.2 新增内容（Margyott 剧情 / 无尽之塔）
+
+### 人名/称号
+| EN | ZH |
+|---|---|
+| Margyott | 马尔乔特（称 Lord Margyott 时为"马尔乔特领主"） |
+| Catherine | 凯瑟琳 |
+| The Pale One (Prime) | 苍白者（本源） |
+| Knight of War | 战争骑士 |
+| Tree of Masks | 面具之树 |
+| Harbor Guard | 港口卫兵 |
+| Champion（作为称呼/称号，指众神选中的玩家） | 勇士（"Champion's Coin"仍为"冠军硬币"，竞技场头衔仍为"冠军"） |
+| Champion of the Gods | 众神之勇士 |
+| the First Coin | 第一枚硬币 |
+
+### 地名
+| EN | ZH |
+|---|---|
+| Margyott's Castle | 马尔乔特城堡 |
+| Harbor | 港口 |
+| Secret Isle | 隐秘之岛 |
+| Catacombs of Corpses | 尸骸地下墓穴 |
+| Pit of Corpses | 尸骸之坑 |
+| Rhoga Caverns | 罗加洞窟 |
+| Swamp Cave | 沼泽洞穴 |
+| Rhoga Mountain Foot | 罗加山脚 |
+| Icefall Passage | 冰瀑通道 |
+| Plane（无尽之塔的层） | 位面 |
+
+### 物品/系统词
+| EN | ZH |
+|---|---|
+| Blood Rose | 血玫瑰 |
+| blood altar | 血祭坛 |
+| Champion's Mask | 勇士面具 |
+| Unfinished Mask | 未完成的面具 |
+| Blood Mask Fragment | 血面具碎片 |
+| Corrupted Shell of a Coin | 堕落硬币外壳 |
+| Boat Pass | 船只通行证 |
+| Pale gem（small / large） | 苍白宝石（小型 / 大型） |
+| Pale One's Power / Wrath / Sword / Spear / Shield | 苍白者之力 / 之怒 / 之剑 / 之矛 / 之盾 |
+| Sanctuary of the Gods / Blessing of the Gods | 众神庇护所 / 众神的祝福 |
+| Vampiric Strength | 吸血之力 |

@@ -6,6 +6,7 @@ action,action-0eb60bf0-4c9d-bdd8-5ece-245292ce189c,"Ahh, you again.",啊，又�
 action,action-a0a15b14-6a67-b41e-b7b2-7332ec13de2c,Or is it a mere traveler?,还是说，只是个过路的旅人？
 option,choice-ef1b9da4-933a-6f50-652c-c2622d18c741,Who are you?,你是谁？
 option,choice-94617c2d-1495-b42d-db8b-870af9a66075,What are you doing here?,你在这里做什么？
+option,choice-4b12af03-a623-a32d-483a-1214cc9a3003,Have you seen a blonde guy lately?,最近见过一个金发男人吗？
 option,choice-2fced592-f4bd-f8b8-2c7e-4f2d4f80a5c7,I will help you with the gems.,我来帮你找宝石。
 option,choice-1c6eb76e-e5b9-cf62-7550-ae3a5201fc87,"Here, I have some gems to spare.",给，我这里有些多余的宝石。
 option,choice-9aa94d72-dea1-4049-47fa-dd07db88ace0,"Here, I have some gems to spare.",给，我这里有些多余的宝石。
@@ -62,3 +63,6 @@ action,action-25cada10-c774-ff43-2d4d-a42e9616d573,But you don't seem to be stro
 action,action-a4e1d04c-8249-4fd5-5256-9217ea2a4b16,"You should consider joining us before entering the temple.
 So far, none of the fighters have come out of the temple.","在进入神殿之前，你应该考虑加入我们。
 到目前为止，还没有一个战士从神殿里出来过。"
+action,action-a3360ce9-b70d-98fa-0fc9-fbd213f0178b,"No.
+No one has wandered into our sanctuary in a very long time.","没有。
+已经很久没有人闯入我们的圣所了。"

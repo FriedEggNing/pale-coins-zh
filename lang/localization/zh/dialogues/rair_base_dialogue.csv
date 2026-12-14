@@ -3,6 +3,7 @@ action,action-58d848d7-7418-78e3-4400-a73c01cd423f,Hello my friend.,你好，我
 action,action-5fdb683b-aed7-04ca-b955-43a22982d0e6,"What is it, that #:Rair:# can do for you?",有什么是#:莱尔:#能为你效劳的？
 option,choice-34cce623-bd6c-bcb6-5838-d6ef52c85ce2,Where am I?,我这是在哪儿？
 option,choice-26f95e6a-9bb4-a8c9-e979-80d45d79e5a8,I need information...,我需要打听些消息……
+option,choice-14261707-577d-86b9-3ff2-762d05f96c8a,Quentin is dead.,昆廷死了。
 option,choice-3a3744f1-ee8d-04b7-e12e-45adf107f990,Who are the drunk men in the corner?,角落里那几个醉汉是什么人？
 option,choice-3025cc88-97bf-b1e9-6a9b-e0aa721a6ea3,I could take care of Thorald.,我可以帮你解决索拉尔德。
 option,choice-1402f995-21d5-bce9-10c1-4fca79a902ee,Thorald will pay the bills.,索拉尔德会付账的。
@@ -19,6 +20,7 @@ action,action-3f0e150b-42bb-f508-97e4-3e8dc6d2034b,"At the Crossroad Inn.
 The best tavern around.","在十字路旅店。
 这一带最好的酒馆。"
 action,action-4f15cc7d-cd42-a36a-1053-04c55ddcf46a,Sure... What do you want to know?,当然……你想知道什么？
+option,choice-77f5b8b8-b53e-a0bc-369c-f1bbb9b1c543,Where is Quentin?,昆廷在哪？
 option,choice-129d46f1-6e19-08d1-d96c-2ca9ed11fd0e,What do you know about the capital?,你对王都了解多少？
 option,choice-24c362a4-423d-19a3-b6f2-97b989703e11,How can I get a permit for the capital?,我怎样才能拿到进入王都的通行证？
 option,choice-6b94196c-c0a9-0c26-0a0b-733da2e69449,Tell me about the nearby areas.,跟我说说附近的地方吧。
@@ -213,3 +215,16 @@ action,action-34ebe95b-531a-5695-fb8c-125a6df35bd0,"Yes, I do get the bottles di
 Every now and then we plan a trip to the academy, to stock up some bottles.","是的，我的酒确实是直接从学院进的。
 我们时不时会安排一趟去学院的行程，补些存货。"
 action,action-65f29093-9485-4f77-5b61-bd44563af83c,There's nothing else to say about the wine.,关于酒，没什么别的好说的了。
+action,action-225f0b1e-9bf3-885a-088e-ca4dbaf3f1c8,"Well, I don't know.
+As long as he pays rent, I don't care either.","这我可不知道。
+只要他按时付房钱，我也懒得管。"
+action,action-ef148479-2c26-4261-ddf1-a29c1feeb8c6,"He mentioned meeting someone in the swamp, but that's it.",他提过要去沼泽见个人，就这些。
+action,action-2ebb22b5-c639-ef98-65bc-de4bb5023663,You should search for him there if you need something.,你要是找他有事，就去那儿找找吧。
+action,action-77ba80fd-8d2e-4b84-a956-666aaf5bb2ab,"What are you telling me?
+Did you kill him?","你说什么？
+是你杀的？"
+option,choice-13b1b77b-53c0-63a5-e254-da57e70e0401,He is impaled deep in the swamp.,他被钉死在沼泽深处了。
+action,action-2a9d6f4d-c2b8-b2a1-9cd5-e87293984643,Oh my...,我的天……
+action,action-860c1138-f825-da61-2eeb-1d3c4c9daf6a,"Quentin has been doing business with Lord Margyott lately.
+Let's hope he doesn't impale anyone just like this.","昆廷最近一直在和马尔乔特领主做生意。
+但愿他不会就这么把别人也钉死。"
